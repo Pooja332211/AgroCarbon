@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+
+<h2 id="welcome"></h2>
+
+<script>
+const user = localStorage.getItem("user");
+
+document.getElementById("welcome").innerText =
+  "🌱 Welcome " + user;
+</script>
+
+</body>
+</html>
